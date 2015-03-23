@@ -5,6 +5,7 @@ There are other miscellaneous functions within JSQueue tools that you may find u
 - [Displaying Load Animations](#displaying-load-animations)
 - [Changing Element Values](#changing-an-element-value)
 - [Hiding Elements](#hiding-elements)
+- [Running JavaScript Functions](#running-javascript-functions)
 
 ##Delaying Actions
 You can schedule a JSQueue action to run at a later date with *TOOLS_DELAY_ACTION*. You can use this as follows:
@@ -109,3 +110,17 @@ jsqueue.add(
     });
 ```
 This will hide both the *site-description* and the *site-title* elements.
+
+##Running JavaScript Functions
+At some point you may need to run a standard JavaScript function, which you can do with *TOOLS_RUN_FUNCTION*. You can use it as follows:
+```JavaScript
+jsqueue.add(
+    {
+        'component': 'TOOLS',
+        'command': 'TOOLS_RUN_FUNCTION',
+        'data': {
+            'afunction': 'updatePage'
+        }
+    });
+```
+This will call the *updatePage* function when this command in the queue is called.

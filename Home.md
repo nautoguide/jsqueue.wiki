@@ -1,7 +1,7 @@
 #JSQueue Wiki
 
 ##Tools
-- [Manipulating Buttons](https://github.com/nautoguide/jsqueue/wiki/Manipulating-Buttons)
 - [Event Handling](https://github.com/nautoguide/jsqueue/wiki/Event-Handling)
 - [REST API](https://github.com/nautoguide/jsqueue/wiki/REST-API)
+- [Manipulating Buttons](https://github.com/nautoguide/jsqueue/wiki/Manipulating-Buttons)
 - [Miscellaneous Functions](https://github.com/nautoguide/jsqueue/wiki/Miscellaneous-Functions)

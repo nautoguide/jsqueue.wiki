@@ -4,6 +4,7 @@ There are other miscellaneous functions within JSQueue tools that you may find u
 - [Delaying Actions](#delaying-actions)
 - [Displaying Load Animations](#displaying-load-animations)
 - [Changing Element Values](#changing-an-element-value)
+- [Hiding Elements](#hiding-elements)
 
 ##Delaying Actions
 You can schedule a JSQueue action to run at a later date with *TOOLS_DELAY_ACTION*. You can use this as follows:
@@ -76,3 +77,35 @@ jsqueue.add(
     });
 ```
 What this will do is it will change the value of the *#site-header* element to be *JSQueue*
+
+##Hiding Elements
+You can hide elements in JSQueue with the following code:
+```JavaScript
+jsqueue.add(
+    {
+        {
+            'component': 'TOOLS',
+            'command': 'TOOLS_TOGGLE_HIDDEN',
+            'data': {
+                'elements': [
+                    '#site-description'
+                ]
+        }
+    });
+```
+What this will do is it will hide the *site-description* element until it's been told to unhide otherwise. If you want to hide multiple elements at the same time you can add more elements to the array:
+```JavaScript
+jsqueue.add(
+    {
+        {
+            'component': 'TOOLS',
+            'command': 'TOOLS_TOGGLE_HIDDEN',
+            'data': {
+                'elements': [
+                    '#site-description',
+                    '#site-title
+                ]
+        }
+    });
+```
+This will hide both the *site-description* and the *site-title* elements.

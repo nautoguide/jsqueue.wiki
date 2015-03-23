@@ -1,5 +1,5 @@
 #JSQueue - REST API
-JSQueue supports sending and receiving data through a REST API, this is handled through the *TOOLS_REST_API* command.
+JSQueue supports asynchronously sending and receiving data through a REST API, this is handled through the *TOOLS_REST_API* command.
 
 REST API Methods:
 - [Sending and Receiving Data](#sending-and-receiving-data)

@@ -1,0 +1,60 @@
+#JSQueue Tools - Miscellaneous Functions
+
+There are other miscellaneous functions within JSQueue tools that you may find useful. These include:
+- [Delaying Actions](#delaying-actions)
+- [Displaying Load Animations](#displaying-load-animations)
+
+##Delaying Actions
+You can schedule a JSQueue action to run at a later date with *TOOLS_DELAY_ACTION*. You can use this as follows:
+
+````JavaScript
+jsqueue.add(
+    {
+        'component': 'TOOLS',
+        'command': 'TOOLS_DELAY_ACTION',
+        'data': {
+            //The JSQueue command to run after the delay.
+            'component': 'TOOLS',
+            'command': 'TOOLS_CHANGE_BUTTON_TEXT',
+            'data': {
+                'button': '#config-save',
+                'text': 'Save'
+            },
+            //The delay in milliseconds
+            delay': '5000'
+        }
+    }
+});
+````
+
+This will schedule the button of *#config-save* to change the text to *Save* (As shown [here](https://github.com/nautoguide/jsqueue/wiki/Manipulating-Buttons)) after 5 seconds. You can schedule any JSQueue action like you would elsewhere, apart from being able to chain commands.
+
+##Displaying Load Animations
+As you may have seen in [manipulating buttons](https://github.com/nautoguide/jsqueue/wiki/Manipulating-Buttons), JSQueue supports displaying load animations to signify that a process is happening. This isn't just restricted to just buttons though, it can be applied to any element with *TOOLS_DISPLAY_LOAD_ANIMATION*.
+
+You can use it as follows:
+```JavaScript
+jsqueue.add(
+    {
+        'component': 'TOOLS',
+        'command': 'TOOLS_DISPLAY_LOAD_ANIMATION',
+        'data': {
+            //The element to display the load animation on.
+            'element': '#config-save'
+        }
+    }
+});
+```
+This will append `<span class='glyphicon glyphicon-refresh spinning'></span>` to the element provided, so if you had a button with the syntax of
+```XML
+<button id="config-save">
+Save Changes
+</button>
+```
+and called the display load animation command it will become
+```XML
+<button id="config-save">
+Save Changes
+<span class='glyphicon glyphicon-refresh spinning'></span>
+</button>
+```

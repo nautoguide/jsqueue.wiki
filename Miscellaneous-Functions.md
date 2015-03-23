@@ -3,6 +3,7 @@
 There are other miscellaneous functions within JSQueue tools that you may find useful. These include:
 - [Delaying Actions](#delaying-actions)
 - [Displaying Load Animations](#displaying-load-animations)
+- [Changing Element Values](#changing-an-element-value)
 
 ##Delaying Actions
 You can schedule a JSQueue action to run at a later date with *TOOLS_DELAY_ACTION*. You can use this as follows:
@@ -58,3 +59,20 @@ Save Changes
 <span class='glyphicon glyphicon-refresh spinning'></span>
 </button>
 ```
+
+##Changing an Element Value
+You can change the value of an element in JSQueue as follows:
+```JavaScript
+jsqueue.add(
+    {
+        {
+            'component': 'TOOLS',
+            'command': 'TOOLS_UPDATE_VALUE',
+            'data': {
+                'element': '#site-header',
+                'value': 'JSQueue'
+            }
+        }
+    });
+```
+What this will do is it will change the value of the *#site-header* element to be *JSQueue*

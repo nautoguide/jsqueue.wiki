@@ -24,7 +24,7 @@ jsqueue.add(
                 'text': 'Save'
             },
             //The delay in milliseconds
-            delay': '5000'
+            'delay': '5000'
         }
     }
 });

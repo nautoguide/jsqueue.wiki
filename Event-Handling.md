@@ -66,8 +66,11 @@ jsqueue.add(
                      }
                  },
                  {
+                     //The class that you want to add the event listener to.
                      "aclass": "#config-save",
+                     //The type of trigger
                      "atrigger": "click",
+                     //The function to run when the event is triggered.
                      "afunction": function () {
                           jsqueue.add(
                             {

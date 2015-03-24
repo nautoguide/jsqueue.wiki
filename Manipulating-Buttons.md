@@ -15,6 +15,7 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_ENABLE_BUTTON',
             'data': {
+                //The button that you want to enable.
                 'button': '#config-save'
             }        
         });
@@ -26,7 +27,9 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_ENABLE_BUTTON',
             'data': {
+                //The button that you want to enable.
                 'button': '#config-save',
+                //The text that you want to set to the button.
                 'text': 'Saved.'
             }        
         });
@@ -38,8 +41,9 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_ENABLE_BUTTON',
             'data': {
+                //The button that you want to enable.
                 'button': '#config-save',
-                'text': 'Saved.',
+                //If you want to revert the text back to what it was before.
                 'revert': true
             }        
         });
@@ -51,9 +55,11 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_ENABLE_BUTTON',
             'data': {
+                //The button that you want to enable.
                 'button': '#config-save',
-                'text': 'Saved.',
+                //If you want to revert the text to what it was before.
                 'revert': true,
+                //The class you want to set the button to.
                 'aclass': 'btn-danger'
             }        
         });
@@ -67,6 +73,7 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_DISABLE_BUTTON',
             'data': {
+                //The button that you want to disable.
                 'button': '#config-save'
             }        
         });
@@ -78,7 +85,9 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_DISABLE_BUTTON',
             'data': {
+                //The button that you want to disable.
                 'button': '#config-save',
+                //The text that you want to set to the button.
                 'text': 'Saved.'
             }        
         });
@@ -90,8 +99,11 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_DISABLE_BUTTON',
             'data': {
+                //The button that you want to disable.
                 'button': '#config-save',
+                //The text that you want to set to the button.
                 'text': 'Saved.',
+                //Whether you want to display a load animation or not.
                 'displayLoadAnimation': true
             }        
         });
@@ -103,8 +115,11 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_DISABLE_BUTTON',
             'data': {
+                //The button that you want to disable.
                 'button': '#config-save',
+                //The text that you want to set to the button.
                 'text': 'Saved.',
+                //The class that you want to set to the button.
                 'aclass': 'btn-danger'
             }        
         });
@@ -118,7 +133,9 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_CHANGE_BUTTON_TEXT',
             'data': {
+                //The button that you want to change the text of.
                 'button': '#config-save',
+                //The text that you want to set to the button.
                 'text': 'Saved.',
             }        
         });
@@ -132,9 +149,13 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_CHANGE_BUTTON_COLOUR',
             'data': {
+                //The button that you want to change the colour of.
+                'button': '#config-delete'
+                //The class you want to assign to the button.
                 'toAdd': 'btn-primary',
+                //The current class that you want to remove from the button.
                 'toRemove': 'btn-danger'
             }        
         });
 ````
-
+This will remove the *btn-danger* class from *#config-delete* and it will add the *btn-primary* class to it.

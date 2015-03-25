@@ -13,9 +13,10 @@ jsqueue.add(
         'component': 'TOOLS',
         'command': 'TOOLS_REST_API',
         'data': {
+            //The location of the REST API service that you're using. 
             'uri': '{$uri}{$schema}/_portal/',
              //The data you want to send to the REST API.
-             'json': {
+            'json': {
                 //The API that you're interfacing with.
                 "api": "configuration_api",
                 //The call you wish to do to that API
@@ -34,6 +35,7 @@ jsqueue.add(
         'component': 'TOOLS',
         'command': 'TOOLS_REST_API',
         'data': {
+            //The location of the REST API service that you're using. 
             'uri': '{$uri}{$schema}/{$app}/',
             //The data you want to send to the REST API.
             'json': {
@@ -61,6 +63,7 @@ jsqueue.add(
         'component': 'TOOLS',
         'command': 'TOOLS_REST_API',
         'data': {
+            //The location of the REST API service that you're using. 
             'uri': '{$uri}{$schema}/_portal/',
             //The form element that you wish to validate.
             'form': '#user_type_create_form',

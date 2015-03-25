@@ -71,7 +71,9 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_UPDATE_VALUE',
             'data': {
+                //The element that you want to change the value of
                 'element': '#site-header',
+                //What you want to set the value of the element to
                 'value': 'JSQueue'
             }
         }
@@ -88,6 +90,7 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_TOGGLE_HIDDEN',
             'data': {
+                //All of the elements that you want to hide.
                 'elements': [
                     '#site-description'
                 ]
@@ -102,6 +105,7 @@ jsqueue.add(
             'component': 'TOOLS',
             'command': 'TOOLS_TOGGLE_HIDDEN',
             'data': {
+                //All of the elements that you want to hide.
                 'elements': [
                     '#site-description',
                     '#site-title
@@ -119,6 +123,7 @@ jsqueue.add(
         'component': 'TOOLS',
         'command': 'TOOLS_RUN_FUNCTION',
         'data': {
+            //The function that you want to run.
             'afunction': 'updatePage'
         }
     });

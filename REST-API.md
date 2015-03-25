@@ -15,7 +15,7 @@ jsqueue.add(
         'data': {
             //The location of the REST API service that you're using. 
             'uri': '{$uri}{$schema}/_portal/',
-             //The data you want to send to the REST API.
+            //The data you want to send to the REST API.
             'json': {
                 //The API that you're interfacing with.
                 "api": "configuration_api",

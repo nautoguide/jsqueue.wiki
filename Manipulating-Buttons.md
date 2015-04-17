@@ -20,6 +20,18 @@ jsqueue.add(
             }        
         });
 ````
+You can enable multiple buttons in one call with the following code:
+```JavaScript
+jsqueue.add(
+        {
+            'component': 'TOOLS',
+            'command': 'TOOLS_ENABLE_BUTTON',
+            'data': {
+                //The buttons that you want to enable.
+                'buttons': ["#button1", "#button2", "#button3"]
+            }        
+        });
+```
 You can optionally pass in a text field into the data array if you wanted to change the button text at the same time, this would be done as follows:
 ````JavaScript    
 jsqueue.add(
@@ -78,6 +90,18 @@ jsqueue.add(
             }        
         });
 ````
+You can disable multiple buttons in one call with the following code:
+```JavaScript
+jsqueue.add(
+        {
+            'component': 'TOOLS',
+            'command': 'TOOLS_DISABLE_BUTTON',
+            'data': {
+                //The buttons that you want to disable.
+                'buttons': ["#button1", "#button2", "#button3"]
+            }        
+        });
+```
 You can optionally pass in a text field into the data array if you wanted to change the button text at the same time, this would be done as follows:
 ````JavaScript    
 jsqueue.add(

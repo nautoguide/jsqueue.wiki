@@ -31,7 +31,7 @@ jsqueue.add(
     'command: 'TOOLS_PROGRESS_UPDATE',
     'data': {
         //The name of the progress bar that you defined when you created the progress bar.
-        'element: '#progress-of-render',
+        'element': '#progress-of-render',
         //How far the progress bar has progressed.
         'progress': '75%'
     }

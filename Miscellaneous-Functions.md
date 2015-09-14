@@ -136,7 +136,7 @@ jsqueue.add(
                 //All of the elements that you want to hide.
                 'elements': [
                     '#site-description',
-                    '#site-title
+                    '#site-title'
                 ]
         }
     });
